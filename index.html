@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The World of Fairy Tales</title>
+    <style>
+        /* --- Google Fonts Import --- */
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Lato:wght@400;700&display=swap');
+
+        /* --- Global Styles --- */
+        body {
+            font-family: 'Lato', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fdfaf6; /* Warm, parchment-like white */
+            color: #4a4a4a;
+            line-height: 1.7;
+        }
+
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            color: #225c40; /* Dark Forest Green */
+        }
+
+        /* --- Header --- */
+        .header {
+            background-image: url('https://images.unsplash.com/photo-1574808745940-0a2a44a63162?q=80&w=2070&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            height: 60vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            position: relative;
+        }
+
+        .header::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5); /* Dark filter for better readability */
+        }
+
+        .header-content {
+            z-index: 1;
+            padding: 20px;
+        }
+
+        .header h1 {
+            font-size: 3.5rem;
+            margin: 0;
+            color: white;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+        }
+
+        .header p {
+            font-size: 1.2rem;
+            margin-top: 10px;
+            font-family: 'Lato', sans-serif;
+        }
+
+        /* --- Content Sections --- */
+        .content-section {
+            padding: 50px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+        }
+
+        /* --- Fairy Tale Cards --- */
+        .maerchen-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .maerchen-karte {
+            background: #ffffff;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .maerchen-karte:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        }
+
+        .maerchen-karte img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .maerchen-karte-content {
+            padding: 25px;
+        }
+
+        .maerchen-karte h3 {
+            margin-top: 0;
+            font-size: 1.6rem;
+        }
+
+        /* --- Quote Section --- */
+        .zitat-sektion {
+            background-color: #e8f5e9; /* Light Green */
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .zitat-sektion blockquote {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-style: italic;
+            max-width: 700px;
+            margin: 0 auto 20px;
+            border: none;
+            color: #1a3e2d;
+        }
+
+        .zitat-sektion footer {
+            font-weight: bold;
+            color: #225c40;
+        }
+
+        /* --- Elements List --- */
+        .merkmale-liste {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .merkmale-liste li {
+            position: relative;
+            padding-left: 25px;
+            margin-bottom: 10px;
+        }
+
+        .merkmale-liste li::before {
+            content: '✨';
+            position: absolute;
+            left: 0;
+            top: 0;
+            color: #b8860b; /* Gold */
+        }
+
+        /* --- Footer --- */
+        .footer {
+            background-color: #225c40;
+            color: #e0e0e0;
+            text-align: center;
+            padding: 25px;
+            margin-top: 40px;
+        }
+        
+        /* --- Responsive Adjustments --- */
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2.5rem;
+            }
+            .section-title, .zitat-sektion blockquote {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-content">
+            <h1>The World of Fairy Tales</h1>
+            <p>Where magic comes to life and dreams come true.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="content-section" id="introduction">
+            <h2 class="section-title">What Are Fairy Tales?</h2>
+            <p>Fairy tales are short stories that tell of wondrous events. They transport us to a world full of magic, talking animals, brave heroes, and dark forces. Originally passed down orally, they were shared through generations before collectors like the Brothers Grimm began to write them down. Fairy tales exist in almost every culture in the world, often containing deeper truths and moral lessons about life, courage, and the eternal struggle between good and evil.</p>
+        </section>
+
+        <section class="content-section" id="famous-tales">
+            <h2 class="section-title">Famous German Fairy Tales</h2>
+            <div class="maerchen-grid">
+                <div class="maerchen-karte">
+                    <img src="https://images.unsplash.com/photo-1588243743521-a96860b45a98?q=80&w=1964&auto=format&fit=crop" alt="A red riding hood in the forest">
+                    <div class="maerchen-karte-content">
+                        <h3>Little Red Riding Hood</h3>
+                        <p>A little girl is sent by her mother through the forest to her sick grandmother. Despite being warned not to stray from the path, she is distracted by the big bad wolf, who then eats the grandmother and Little Red Riding Hood. A huntsman finally saves them both.</p>
+                    </div>
+                </div>
+                <div class="maerchen-karte">
+                    <img src="https://images.unsplash.com/photo-1603223842857-3a649377759a?q=80&w=1974&auto=format&fit=crop" alt="A gingerbread house in the forest">
+                    <div class="maerchen-karte-content">
+                        <h3>Hansel and Gretel</h3>
+                        <p>The siblings Hansel and Gretel are abandoned in the forest by their poor parents. They discover a house made of gingerbread that belongs to an evil witch. Through their cleverness, they manage to escape the witch and return home laden with treasures.</p>
+                    </div>
+                </div>
+                <div class="maerchen-karte">
+                    <img src="https://images.unsplash.com/photo-1604634752445-428a1c944116?q=80&w=1974&auto=format&fit=crop" alt="A red apple in a hand">
+                    <div class="maerchen-karte-content">
+                        <h3>Snow White</h3>
+                        <p>A beautiful princess is envied by her vain and evil stepmother, who wants her killed. Snow White flees and finds shelter with seven dwarfs. However, the queen finds her and poisons her with an apple, until a prince comes to her rescue.</p>
+                    </div>
+                </div>
+                <div class="maerchen-karte">
+                    <img src="https://images.unsplash.com/photo-1599540062224-71d7c369e599?q=80&w=1974&auto=format&fit=crop" alt="A glass slipper on a staircase">
+                    <div class="maerchen-karte-content">
+                        <h3>Cinderella</h3>
+                        <p>A kind-hearted girl suffers under her stepmother and stepsisters. With magical help, she attends a royal ball and captures the prince's heart. She loses her glass slipper, which helps the prince find her again and marry her.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <section class="zitat-sektion">
+        <div class="container">
+            <blockquote>"Deep meaning often lies in childish fairy tales."</blockquote>
+            <footer>— Friedrich von Schiller</footer>
+        </div>
+    </section>
+
+    <main class="container">
+        <section class="content-section" id="elements">
+            <h2 class="section-title">Elements of a Fairy Tale</h2>
+            <p>Although every fairy tale is unique, they share many common characteristics:</p>
+            <ul class="merkmale-liste">
+                <li><strong>The Beginning:</strong> They often start with the words "Once upon a time..."</li>
+                <li><strong>Magical Beings:</strong> Fairies, witches, dwarfs, giants, or dragons are common characters.</li>
+                <li><strong>Talking Animals:</strong> Animals that possess human traits and can speak.</li>
+                <li><strong>The Struggle of Good vs. Evil:</strong> A clear conflict between good and evil characters.</li>
+                <li><strong>The Moral:</strong> In the end, good triumphs, and a lesson is conveyed.</li>
+                <li><strong>The Happy Ending:</strong> They usually end with "...and they all lived happily ever after."</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 The World of Fairy Tales. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
